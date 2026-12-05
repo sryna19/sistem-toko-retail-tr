@@ -157,11 +157,4 @@ Kelas `tr.TestRunner` menguji 28 asersi yang mencakup seluruh fitur utama:
 | TC-20..21 | Pembatalan transaksi | Batalkan transaksi `PRD-007` x5 | Status transaksi menjadi `DIBATALKAN` dan stok `PRD-007` kembali ke nilai awal |
 | TC-22..28 | Laporan harian, stok menipis, top 3 | 2 transaksi aktif (total 25 unit) | Ringkasan harian mencatat 2 transaksi aktif, 4 produk stok `< 10` terdeteksi, top 3 berurutan `PRD-001` (11), `PRD-005` (10), `PRD-008` (3) |
 
-### Catatan Bukti Screenshot untuk Laporan Tim
 
-Setelah mengompilasi dan menjalankan `java -cp out tr.Main` serta `java -cp out tr.TestRunner` di komputer lokal yang terpasang JDK, ambil tangkapan layar untuk:
-1. Tampilan menu utama dan daftar produk.
-2. Proses transaksi multi-item beserta struk tercetak di konsol.
-3. Penanganan input salah (huruf pada menu angka / kode produk tidak ditemukan).
-4. Tampilan laporan penjualan harian, stok menipis, dan 3 produk terlaris.
-5. Hasil eksekusi `tr.TestRunner`.
